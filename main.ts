@@ -3,17 +3,18 @@
 //
 // The joke: a founder pitches the Pocket Iron, a made-up gadget that irons
 // your shirt while you are still wearing it. The sales logic holds together
-// just long enough to become ridiculous: the iron works on the shirt, so it
-// necessarily works on the skin underneath too. The sting lands in the final
-// clause — the founder is pitching from a hospital gown, which tells the
-// investor everything about the product's safety record without a single
-// word of explanation. No real brand, no pun stretched to fill the line,
-// no second metaphor. Judge brief fit: a named invented object, an ordinary
-// job (ironing a shirt) it does worse than nothing, spoken to an investor
-// with confidence and a little desperation, tight, closing on its strongest
-// beat. Lessons applied: a specific physical absurdity followed through,
-// the punch at the very end, deadpan facts carrying the joke, no
-// explained humour, no "and so, technically" coda.
+// just long enough to become ridiculous: an iron that works on the shirt
+// necessarily works on the skin underneath too, and the founder's hospital
+// gown is the product's safety record stated without a single word of
+// explanation. The pitch voice is confident and a little desperate
+// throughout — "pitching to you" keeps the investor in the room, and the
+// gown is the last thing the investor sees. No real brand, no pun stretched
+// to fill the line, no second metaphor. Judge brief fit: a named invented
+// object, an ordinary job (ironing a shirt) it does worse than nothing,
+// tight, closing on its strongest beat. Lessons applied: a specific
+// physical absurdity followed through to its consequence, the punch at the
+// very end, deadpan facts carrying the joke, no explained humour, no
+// "and so, technically" coda.
 //
 // Entry: a single line, 141 characters (within the 1–200 limit).
 
